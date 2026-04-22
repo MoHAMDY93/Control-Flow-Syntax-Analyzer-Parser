@@ -37,3 +37,11 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Additional ignores for built/generated files ###
+*.log
+*.tmp
+*.swp
+*.bak
+*.class
+hs_err_pid*
