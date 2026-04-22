@@ -1,0 +1,15 @@
+// Test 5: Empty blocks and empty statements
+if (true) {
+    // empty then-block
+} else {
+    ;
+}
+
+for (int i = 0; i < 3; i = i + 1) {
+    // empty body block
+}
+
+for ( ; ; ) {
+    // infinite loop skeleton — empty init, condition, update
+    ;
+}

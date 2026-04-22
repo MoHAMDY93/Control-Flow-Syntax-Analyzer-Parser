@@ -1,0 +1,7 @@
+// Test 7: Syntax errors — missing parenthesis and missing semicolon
+// Expected: parser reports 2 errors and does NOT build an AST
+
+int x = 10
+if x > 5 {
+    x = 0;
+}

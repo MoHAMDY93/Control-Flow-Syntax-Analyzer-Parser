@@ -1,0 +1,11 @@
+// Test 6: Dangling-else problem
+// The 'else' must associate with the NEAREST 'if' (inner one).
+// ANTLR4 resolves this correctly by default (greedy matching).
+int x = 1;
+int y = 2;
+
+if (x > 0)
+    if (y > 0)
+        x = x + y;
+    else
+        x = 0;     // <-- belongs to inner if (y > 0), NOT the outer one
